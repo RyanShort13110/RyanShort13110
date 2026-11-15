@@ -1,60 +1,107 @@
-# Hey, I'm Ryan. 👋
+<div align="center">
 
-**Web developer · Creative frontend · Web systems**
+  <img src="./assets/ryan-short-hero.gif" width="100%" alt="Ryan Short — creative frontend and web systems. Animated orbit graphic." />
 
-*I build the experiences people see — and the systems that keep them working.*
+  <br />
 
-[**Portfolio**](https://ryanshort.dev) · [**LinkedIn**](https://www.linkedin.com/in/ryanshort-developer/) · [**Email**](mailto:ryanshort.dev@gmail.com)
+  <p><strong>I build what people experience — and engineer what makes it work.</strong></p>
 
----
+  <br />
 
-### A little about me
+  <a href="https://ryanshort.dev"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_MY_WORK-44E4F5?style=for-the-badge&labelColor=111927&color=44E4F5" /></a>
+  <a href="https://behind-the-corridors.netlify.app/"><img alt="Play Behind" src="https://img.shields.io/badge/PLAY_BEHIND.-F69B80?style=for-the-badge&labelColor=111927&color=F69B80" /></a>
+  <a href="https://www.linkedin.com/in/ryanshort-developer/"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-223349?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I'm a web developer who enjoys both sides of the work: making ambitious designs feel great in a browser, and building the less-visible systems that make websites useful and maintainable.
-
-At **Inhabit**, I work across a multi-brand web portfolio, from GSAP-powered experiences and custom WordPress/PHP development to marketing integrations and content architecture. Lately, I've also been exploring lighter, Git-backed site builds with Astro and Pages CMS.
-
-I care about the details that survive launch: responsive behavior, accessibility, content accuracy, reliable integrations, and leaving the codebase in good shape for whoever works on it next.
-
-### Selected work
-
-**[Anyone Home](https://www.anyonehome.com/)** · *Interactive frontend / employer project*  
-GSAP and ScrollTrigger-driven interactions, custom JavaScript, and responsive implementation in a production WordPress environment.
-
-**[Helen Wells Portfolio](https://helen-wells.netlify.app/)** · *Independent client project*  
-An Astro portfolio with Pages CMS editing, Netlify deployment, technical SEO, and subtle GSAP motion — built so the client can manage her own content.
-
-**Multi-brand attribution & form integrations** · *Web systems / employer work*  
-Consent-aware UTM handling and Marketo form integrations designed to carry campaign data into downstream marketing workflows. [See an early public UTM prototype](https://github.com/RyanShort13110/UTM-Data-Capture) *(not the production implementation).*
-
-**AMS Billing modernization** · *Astro / proof of concept*  
-A multi-page Astro rebuild exploring reusable layouts, structured content, dynamic routes, and Git-backed editing with Pages CMS. This is a prototype, not a completed production migration.
-
-**GROW Learning & ValenceDocs** · *CMS-driven frontend work / employer projects*  
-Interactive landing pages, resource filtering, branded Divi templates, blog layouts, and the real-world QA that makes them hold together.
-
-**Behind.** · *Independent game / in-development prototype*  
-A browser-based psychological horror experiment using Three.js, GSAP, Web Audio, and an unusual scroll-to-move mechanic. Built around environmental storytelling, subtle changes, and backtracking rather than constant jump scares.
-
-> Some projects above were developed as part of my employer work. Their source code isn't public, and current brand sites may have changed since my contributions. My [portfolio](https://ryanshort.dev/#work) has more context and case studies.
-
-### What I work with
-
-| Area | Technologies & tools |
-| --- | --- |
-| **Frontend** | JavaScript, HTML, CSS, responsive design, GSAP, ScrollTrigger |
-| **Web platforms** | WordPress, Divi, Astro, Pages CMS, PHP |
-| **Interactive experiments** | Three.js, Web Audio, browser-based 3D |
-| **Marketing & integration** | Marketo, Salesforce workflows, CookieYes, UTM attribution |
-| **Workflow & deployment** | Git, GitHub, Netlify, Cloudflare, VS Code |
-
-### Currently exploring
-
-- **Modern content architecture:** Astro, structured content, Git-backed CMS workflows, and more maintainable sites.
-- **Creative browser experiences:** real-time 3D, interaction design, performance, and atmosphere through *Behind.*
-- **Better developer handoffs:** making complex websites easier for editors and other developers to maintain.
+</div>
 
 ---
 
-**Want to see what this looks like in practice?**  
-[Explore my portfolio and case studies →](https://ryanshort.dev)
+### `01 / ABOUT`
+
+Hey, I'm **Ryan** — a web developer who likes both sides of the work: expressive, interactive frontends and the quieter systems that keep real websites running.
+
+At **Inhabit**, I work across a multi-brand web portfolio, building everything from GSAP-driven experiences and custom WordPress/PHP functionality to marketing integrations. Beyond that, I experiment with **Astro, Git-backed CMS workflows, Three.js, and browser-based storytelling**.
+
+My favorite kind of project looks ambitious, behaves reliably, and is still maintainable six months after launch.
+
+### `02 / FEATURED WORK`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.anyonehome.com/"><img src="./assets/anyone-home.png" alt="Anyone Home — production frontend and GSAP interactions" width="100%" /></a>
+      <h3>Anyone Home</h3>
+      <p><strong>Production frontend · Employer work</strong></p>
+      <p>Interactive branded experiences, custom JavaScript, complex GSAP/ScrollTrigger animation, and responsive implementation within a live WordPress environment.</p>
+      <p><a href="https://www.anyonehome.com/"><strong>Visit website ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://behind-the-corridors.netlify.app/"><img src="./assets/behind.png" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
+      <h3>Behind.</h3>
+      <p><strong>Independent interactive game · In development</strong></p>
+      <p>A first-person psychological horror experience using Three.js, GSAP, Web Audio, and scroll-controlled movement. Retracing your steps becomes part of the storytelling.</p>
+      <p><a href="https://behind-the-corridors.netlify.app/"><strong>▶ Play the live prototype ↗</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://helen-wells.netlify.app/"><img src="./assets/helen.png" alt="Helen Wells — editorial Astro portfolio with Pages CMS" width="100%" /></a>
+      <h3>Helen Wells Portfolio</h3>
+      <p><strong>Independent client website · Delivered</strong></p>
+      <p>A clean, editorial portfolio built with Astro, Pages CMS, Netlify, and understated GSAP motion. Structured so the client can update her own writing and content.</p>
+      <p><a href="https://helen-wells.netlify.app/"><strong>Visit portfolio ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://amsbillingtest.netlify.app/"><img src="./assets/ams-billing.png" alt="AMS Billing — Astro and Pages CMS modernization prototype" width="100%" /></a>
+      <h3>AMS Billing Modernization</h3>
+      <p><strong>Architecture exploration · Proof of concept</strong></p>
+      <p>Multi-page Astro rebuild exploring reusable components, structured content, dynamic routes, and marketing-team editing through Pages CMS.</p>
+      <p><a href="https://amsbillingtest.netlify.app/"><strong>View test deployment ↗</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+<sub>Employer work shown here represents my contributions, not ownership of the brands. Some production sites may have changed since my work. Private company source code is not published.</sub>
+
+### `03 / MORE THAN PRETTY PIXELS`
+
+- **Content and CMS:** Divi/WordPress builds, blog templates, custom fields, Astro content collections, and Git-backed editing workflows.
+- **Marketing systems:** Consent-aware UTM capture, CookieYes, Marketo forms, and downstream attribution workflows. [View an early public UTM prototype ↗](https://github.com/RyanShort13110/UTM-Data-Capture).
+- **Campaign and product sites:** Interactive landing pages, filtering interfaces, and branded templates for projects including GROW Learning and ValenceDocs.
+- **Creative experiments:** Interactive 3D, reactive audio, environmental storytelling, and unconventional browser input in *Behind.*
+
+### `04 / THE TOOLKIT`
+
+<div align="left">
+
+  <img src="https://img.shields.io/badge/JavaScript-111927?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Astro-111927?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/GSAP-111927?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Three.js-111927?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/WordPress-111927?style=flat-square&logo=wordpress&logoColor=60C9E7" alt="WordPress" />
+  <img src="https://img.shields.io/badge/PHP-111927?style=flat-square&logo=php&logoColor=8892BF" alt="PHP" />
+  <img src="https://img.shields.io/badge/HTML5-111927?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-111927?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-111927?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Netlify-111927?style=flat-square&logo=netlify&logoColor=00C7B7" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Cloudflare-111927?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+
+</div>
+
+**Also in the workflow:** Pages CMS · Marketo · CookieYes · GitHub · Web Audio · Responsive design · Accessibility · Technical SEO
+
+### `05 / WHAT'S NEXT`
+
+I'm currently exploring faster content workflows with **Astro + Git-backed CMS tools** and seeing how far I can push **Three.js** for atmospheric, interactive storytelling — before reaching for a full 3D game engine.
+
+---
+
+<div align="center">
+  <strong>Have a project, collaboration, or interesting problem in mind?</strong>
+  <br /><br />
+  <a href="mailto:ryanshort.dev@gmail.com">Email me</a> ·
+  <a href="https://ryanshort.dev">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/ryanshort-developer/">LinkedIn</a>
+  <br /><br />
+  <sub>Design it with intent. Build it to last.</sub>
+</div>
