@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/ryan-short-hero.gif" width="100%" alt="Ryan Short — creative frontend and web systems. Animated orbit graphic." />
+  <img src="https://github.com/user-attachments/assets/6ec628f0-4f96-4be5-9a21-0e85980944ba" width="100%" alt="Ryan Short — creative frontend and web systems. Animated orbit graphic." />
 
   <br />
 
@@ -29,14 +29,14 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.anyonehome.com/"><img src="./assets/anyone-home.png" alt="Anyone Home — production frontend and GSAP interactions" width="100%" /></a>
+      <a href="https://www.anyonehome.com/"><img src="https://github.com/user-attachments/assets/262116ef-04a3-4711-bdf0-a6e29977228c" alt="Anyone Home — production frontend and GSAP interactions" width="100%" /></a>
       <h3>Anyone Home</h3>
       <p><strong>Production frontend · Employer work</strong></p>
       <p>Interactive branded experiences, custom JavaScript, complex GSAP/ScrollTrigger animation, and responsive implementation within a live WordPress environment.</p>
       <p><a href="https://www.anyonehome.com/"><strong>Visit website ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://behind-the-corridors.netlify.app/"><img src="./assets/behind.png" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
+      <a href="https://behind-the-corridors.netlify.app/"><img src="https://github.com/user-attachments/assets/8d1abd7c-fb0e-462d-9b23-c1a7071ee243" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
       <h3>Behind.</h3>
       <p><strong>Independent interactive game · In development</strong></p>
       <p>A first-person psychological horror experience using Three.js, GSAP, Web Audio, and scroll-controlled movement. Retracing your steps becomes part of the storytelling.</p>
@@ -45,14 +45,14 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://helen-wells.netlify.app/"><img src="./assets/helen.png" alt="Helen Wells — editorial Astro portfolio with Pages CMS" width="100%" /></a>
+      <a href="https://helen-wells.netlify.app/"><img src="https://github.com/user-attachments/assets/567ef590-5299-4b84-a516-ecb9ea898ca4" alt="Helen Wells — editorial Astro portfolio with Pages CMS" width="100%" /></a>
       <h3>Helen Wells Portfolio</h3>
       <p><strong>Independent client website · Delivered</strong></p>
       <p>A clean, editorial portfolio built with Astro, Pages CMS, Netlify, and understated GSAP motion. Structured so the client can update her own writing and content.</p>
       <p><a href="https://helen-wells.netlify.app/"><strong>Visit portfolio ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://amsbillingtest.netlify.app/"><img src="./assets/ams-billing.png" alt="AMS Billing — Astro and Pages CMS modernization prototype" width="100%" /></a>
+      <a href="https://amsbillingtest.netlify.app/"><img src="https://github.com/user-attachments/assets/ebc70c23-c267-4dfb-89cb-2ca639a9754d" alt="AMS Billing — Astro and Pages CMS modernization prototype" width="100%" /></a>
       <h3>AMS Billing Modernization</h3>
       <p><strong>Architecture exploration · Proof of concept</strong></p>
       <p>Multi-page Astro rebuild exploring reusable components, structured content, dynamic routes, and marketing-team editing through Pages CMS.</p>
