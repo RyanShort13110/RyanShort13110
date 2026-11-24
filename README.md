@@ -100,7 +100,7 @@ I'm currently exploring faster content workflows with **Astro + Git-backed CMS t
   <strong>Have a project, collaboration, or interesting problem in mind?</strong>
   <br /><br />
   <a href="mailto:ryanshort.dev@gmail.com">Email me</a> ·
-  <a href="https://ryanshort.dev">Portfolio</a> ·
+  <a href="https://www.ryanshort.dev">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/ryanshort-developer/">LinkedIn</a>
   <br /><br />
   <sub>Design it with intent. Build it to last.</sub>
