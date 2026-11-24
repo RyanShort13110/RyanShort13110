@@ -8,7 +8,7 @@
 
   <br />
 
-  <a href="https://ryanshort.dev"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_MY_WORK-44E4F5?style=for-the-badge&labelColor=111927&color=44E4F5" /></a>
+  <a href="https://www.ryanshort.dev"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_MY_WORK-44E4F5?style=for-the-badge&labelColor=111927&color=44E4F5" /></a>
   <a href="https://behind-the-corridors.netlify.app/"><img alt="Play Behind" src="https://img.shields.io/badge/PLAY_BEHIND.-F69B80?style=for-the-badge&labelColor=111927&color=F69B80" /></a>
   <a href="https://www.linkedin.com/in/ryanshort-developer/"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-223349?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
