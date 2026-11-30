@@ -9,7 +9,7 @@
   <br />
 
   <a href="https://www.ryanshort.dev" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/EXPLORE_MY_WORK-44E4F5?style=for-the-badge&labelColor=111927&color=44E4F5" /></a>
-  <a href="https://behind-the-corridors.netlify.app/" target="_blank"><img alt="Play Behind" src="https://img.shields.io/badge/PLAY_BEHIND.-F69B80?style=for-the-badge&labelColor=111927&color=F69B80" /></a>
+  <a href="https://behind-staging.netlify.app/" target="_blank"><img alt="Play Behind" src="https://img.shields.io/badge/PLAY_BEHIND.-F69B80?style=for-the-badge&labelColor=111927&color=F69B80" /></a>
   <a href="https://www.linkedin.com/in/ryanshort-developer/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/CONNECT-223349?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 </div>
@@ -36,7 +36,7 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
       <p><a href="https://www.anyonehome.com/"><strong>Visit website ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://behind-the-corridors.netlify.app/"><img src="https://github.com/user-attachments/assets/8d1abd7c-fb0e-462d-9b23-c1a7071ee243" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
+      <a href="https://behind-staging.netlify.app/"><img src="https://github.com/user-attachments/assets/8d1abd7c-fb0e-462d-9b23-c1a7071ee243" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
       <h3>Behind.</h3>
       <p><strong>Independent interactive game · In development</strong></p>
       <p>A first-person psychological horror experience using Three.js, GSAP, Web Audio, and scroll-controlled movement. Retracing your steps becomes part of the storytelling.</p>
