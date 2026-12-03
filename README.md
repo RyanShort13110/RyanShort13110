@@ -40,7 +40,7 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
       <h3>Behind.</h3>
       <p><strong>Independent interactive game · In development</strong></p>
       <p>A first-person psychological horror experience using Three.js, GSAP, Web Audio, and scroll-controlled movement. Retracing your steps becomes part of the storytelling.</p>
-      <p><a href="https://behind-the-corridors.netlify.app/"><strong>▶ Play the live prototype ↗</strong></a></p>
+      <p><a href="https://behind-staging.netlify.app/"><strong>▶ Play the live prototype ↗</strong></a></p>
     </td>
   </tr>
   <tr>
