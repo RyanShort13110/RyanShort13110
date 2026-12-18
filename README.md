@@ -4,7 +4,7 @@
 
   <br />
 
-  <p><strong>I build what people experience — and engineer what makes it work.</strong></p>
+  <p><strong>I build what people experience - and engineer what makes it work.</strong></p>
 
   <br />
 
@@ -18,7 +18,7 @@
 
 ### `01 / ABOUT`
 
-Hey, I'm **Ryan** — a web developer who likes both sides of the work: expressive, interactive frontends and the quieter systems that keep real websites running.
+Hey, I'm **Ryan** - a developer who likes both sides of the work: expressive, interactive frontends and the quieter systems that keep real websites running.
 
 At **Inhabit**, I work across a multi-brand web portfolio, building everything from GSAP-driven experiences and custom WordPress/PHP functionality to marketing integrations. Beyond that, I experiment with **Astro, Git-backed CMS workflows, Three.js, and game development in Godot**.
 
