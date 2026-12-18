@@ -36,7 +36,7 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
       <p><a href="https://www.anyonehome.com/"><strong>Visit website ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jennifer-jeffcoat.netlify.app/"><img src="assets/jennifer.png" alt="Jennifer Jeffcoat portfolio project card" width="100%" /></a>
+      <a href="https://jennifer-jeffcoat.netlify.app/"><img src="assets/jennifer.webp" alt="Jennifer Jeffcoat portfolio project card" width="100%" /></a>
       <h3>Jennifer Jeffcoat Portfolio</h3>
       <p><strong>Independent client website · Delivered</strong></p>
       <p>A personalized portfolio built with Astro, Pages CMS, and GSAP, combining expressive motion with a content editing workflow the client can manage herself.</p>
@@ -61,14 +61,14 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/behind.png" alt="Concept art for Behind: a dark, repeating corridor" width="100%" />
+      <img src="assets/behind.webp" alt="Concept art for Behind: a dark, repeating corridor" width="100%" />
       <h3>Behind.</h3>
       <p><strong>Independent psychological horror · In development</strong></p>
       <p>A first-person horror experience exploring atmosphere, environmental storytelling, and the unease of retracing your steps. A Godot version is in development alongside a playable browser prototype built with Three.js, GSAP, and Web Audio.</p>
       <p><a href="https://behind-staging.netlify.app/"><strong>▶ Play the browser prototype ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/inherited-sun.png" alt="Concept art for Inherited Sun: a village among ancient ruins" width="100%" />
+      <img src="assets/inherited-sun.webp" alt="Concept art for Inherited Sun: a village among ancient ruins" width="100%" />
       <h3>Inherited Sun</h3>
       <p><strong>Independent first-person RPG · In development</strong></p>
       <p>A Godot RPG set in a world built upon forgotten civilizations. Exploring a hybrid of retro pixel art and low-poly 3D through environmental storytelling, character customization, and layered world building.</p>
