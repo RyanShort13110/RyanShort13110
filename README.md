@@ -20,7 +20,7 @@
 
 Hey, I'm **Ryan** — a web developer who likes both sides of the work: expressive, interactive frontends and the quieter systems that keep real websites running.
 
-At **Inhabit**, I work across a multi-brand web portfolio, building everything from GSAP-driven experiences and custom WordPress/PHP functionality to marketing integrations. Beyond that, I experiment with **Astro, Git-backed CMS workflows, Three.js, and browser-based storytelling**.
+At **Inhabit**, I work across a multi-brand web portfolio, building everything from GSAP-driven experiences and custom WordPress/PHP functionality to marketing integrations. Beyond that, I experiment with **Astro, Git-backed CMS workflows, Three.js, and game development in Godot**.
 
 My favorite kind of project looks ambitious, behaves reliably, and is still maintainable six months after launch.
 
@@ -36,11 +36,11 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
       <p><a href="https://www.anyonehome.com/"><strong>Visit website ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://behind-staging.netlify.app/"><img src="https://github.com/user-attachments/assets/8d1abd7c-fb0e-462d-9b23-c1a7071ee243" alt="Behind. — interactive psychological horror browser game" width="100%" /></a>
-      <h3>Behind.</h3>
-      <p><strong>Independent interactive game · In development</strong></p>
-      <p>A first-person psychological horror experience using Three.js, GSAP, Web Audio, and scroll-controlled movement. Retracing your steps becomes part of the storytelling.</p>
-      <p><a href="https://behind-staging.netlify.app/"><strong>▶ Play the live prototype ↗</strong></a></p>
+      <a href="https://jennifer-jeffcoat.netlify.app/"><img src="assets/jennifer.png" alt="Jennifer Jeffcoat portfolio project card" width="100%" /></a>
+      <h3>Jennifer Jeffcoat Portfolio</h3>
+      <p><strong>Independent client website · Delivered</strong></p>
+      <p>A personalized portfolio built with Astro, Pages CMS, and GSAP, combining expressive motion with a content editing workflow the client can manage herself.</p>
+      <p><a href="https://jennifer-jeffcoat.netlify.app/"><strong>Visit portfolio ↗</strong></a> · <a href="https://github.com/RyanShort13110/j-jeffcoat-portfolio">View source ↗</a></p>
     </td>
   </tr>
   <tr>
@@ -59,6 +59,22 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
       <p><a href="https://amsbillingtest.netlify.app/"><strong>View test deployment ↗</strong></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/behind.png" alt="Concept art for Behind: a dark, repeating corridor" width="100%" />
+      <h3>Behind.</h3>
+      <p><strong>Independent psychological horror · In development</strong></p>
+      <p>A first-person horror experience exploring atmosphere, environmental storytelling, and the unease of retracing your steps. A Godot version is in development alongside a playable browser prototype built with Three.js, GSAP, and Web Audio.</p>
+      <p><a href="https://behind-staging.netlify.app/"><strong>▶ Play the browser prototype ↗</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/inherited-sun.png" alt="Concept art for Inherited Sun: a village among ancient ruins" width="100%" />
+      <h3>Inherited Sun</h3>
+      <p><strong>Independent first-person RPG · In development</strong></p>
+      <p>A Godot RPG set in a world built upon forgotten civilizations. Exploring a hybrid of retro pixel art and low-poly 3D through environmental storytelling, character customization, and layered world building.</p>
+      <p><strong>Currently in development</strong></p>
+    </td>
+  </tr>
 </table>
 
 <sub>Employer work shown here represents my contributions, not ownership of the brands. Some production sites may have changed since my work. Private company source code is not published.</sub>
@@ -68,7 +84,8 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
 - **Content and CMS:** Divi/WordPress builds, blog templates, custom fields, Astro content collections, and Git-backed editing workflows.
 - **Marketing systems:** Consent-aware UTM capture, CookieYes, Marketo forms, and downstream attribution workflows. [View an early public UTM prototype ↗](https://github.com/RyanShort13110/UTM-Data-Capture).
 - **Campaign and product sites:** Interactive landing pages, filtering interfaces, and branded templates for projects including GROW Learning and ValenceDocs.
-- **Creative experiments:** Interactive 3D, reactive audio, environmental storytelling, and unconventional browser input in *Behind.*
+- **Creative experiments:** Interactive 3D, reactive audio, environmental storytelling, and unconventional browser input in the *Behind.* browser prototype.
+- **Game development:** Building *Inherited Sun* and exploring *Behind.* in Godot, with work spanning character customization, world building, atmosphere, and performance optimization.
 
 ### `04 / THE TOOLKIT`
 
@@ -78,6 +95,8 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
   <img src="https://img.shields.io/badge/Astro-111927?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
   <img src="https://img.shields.io/badge/GSAP-111927?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
   <img src="https://img.shields.io/badge/Three.js-111927?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/Godot-111927?style=flat-square&logo=godotengine&logoColor=478CBF" alt="Godot" />
+  <img src="https://img.shields.io/badge/GDScript-111927?style=flat-square&logo=godotengine&logoColor=478CBF" alt="GDScript" />
   <img src="https://img.shields.io/badge/WordPress-111927?style=flat-square&logo=wordpress&logoColor=60C9E7" alt="WordPress" />
   <img src="https://img.shields.io/badge/PHP-111927?style=flat-square&logo=php&logoColor=8892BF" alt="PHP" />
   <img src="https://img.shields.io/badge/HTML5-111927?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
@@ -88,11 +107,11 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
 
 </div>
 
-**Also in the workflow:** Pages CMS · Marketo · CookieYes · GitHub · Web Audio · Responsive design · Accessibility · Technical SEO
+**Also in the workflow:** Pages CMS · Marketo · CookieYes · GitHub · Web Audio · Responsive design · Accessibility · Technical SEO · Game development
 
 ### `05 / WHAT'S NEXT`
 
-I'm currently exploring faster content workflows with **Astro + Git-backed CMS tools** and seeing how far I can push **Three.js** for atmospheric, interactive storytelling — before reaching for a full 3D game engine.
+I'm currently exploring faster content workflows with **Astro + Git-backed CMS tools** while developing **Inherited Sun**, a first-person RPG in Godot. I'm also continuing to explore **Behind.** in Godot, building on the atmosphere and interactive storytelling of its browser prototype.
 
 ---
 
