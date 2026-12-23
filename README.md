@@ -37,7 +37,7 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
     </td>
     <td width="50%" valign="top">
       <a href="https://jennifer-jeffcoat.netlify.app/"><img src="assets/jennifer.webp" alt="Jennifer Jeffcoat portfolio project card" width="100%" /></a>
-      <h3>Jennifer Jeffcoat Portfolio</h3>
+      <h3>Jennifer J. Portfolio</h3>
       <p><strong>Independent client website · Delivered</strong></p>
       <p>A personalized portfolio built with Astro, Pages CMS, and GSAP, combining expressive motion with a content editing workflow the client can manage herself.</p>
       <p><a href="https://jennifer-jeffcoat.netlify.app/"><strong>Visit portfolio ↗</strong></a> · <a href="https://github.com/RyanShort13110/j-jeffcoat-portfolio">View source ↗</a></p>
@@ -46,7 +46,7 @@ My favorite kind of project looks ambitious, behaves reliably, and is still main
   <tr>
     <td width="50%" valign="top">
       <a href="https://helen-wells.netlify.app/"><img src="https://github.com/user-attachments/assets/567ef590-5299-4b84-a516-ecb9ea898ca4" alt="Helen Wells — editorial Astro portfolio with Pages CMS" width="100%" /></a>
-      <h3>Helen Wells Portfolio</h3>
+      <h3>Helen W. Portfolio</h3>
       <p><strong>Independent client website · Delivered</strong></p>
       <p>A clean, editorial portfolio built with Astro, Pages CMS, Netlify, and understated GSAP motion. Structured so the client can update her own writing and content.</p>
       <p><a href="https://helen-wells.netlify.app/"><strong>Visit portfolio ↗</strong></a></p>
